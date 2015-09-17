@@ -26,7 +26,11 @@
 * Context options and parameters
 * Supported Protocols and Wrappers
 
+## Directories
+* [PHP The Right Way](http://www.phptherightway.com/)
+
 ## Tutorials
+* [PHP Classes tutorials](http://www.phpclasses.org/blog/category/php-tutorials/)
 
 ## Audios
 
