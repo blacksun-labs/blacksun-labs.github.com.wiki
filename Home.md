@@ -33,5 +33,6 @@
 * [PHP Classes tutorials](http://www.phpclasses.org/blog/category/php-tutorials/)
 
 ## Audios
+* [Directory of PHP Podcast curated by Cal Evans](http://www.phppodcasts.com/)
 
 ## Videos
